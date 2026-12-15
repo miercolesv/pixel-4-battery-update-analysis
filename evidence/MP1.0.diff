@@ -1,0 +1,45 @@
+--- before-MP1.0.dts
++++ after-MP1.0.dts
+@@ -4050,10 +4050,10 @@
+ 					};
+ 				};
+ 
+ 				qcom,4255777_Google_S5_SWD_LSN_3080mAH_PM7150 {
+-					qcom,max-voltage-uv = <0x43e6d0>;
+-					qcom,fg-cc-cv-threshold-uv = <0x43bfc0>;
++					qcom,max-voltage-uv = <0x3c45b0>;
++					qcom,fg-cc-cv-threshold-uv = <0x3c45b0>;
+ 					qcom,fastchg-current-ma = <0x5dc>;
+ 					qcom,batt-id-kohm = <0x0a>;
+ 					qcom,battery-beta = <0xd70>;
+ 					qcom,battery-therm-kohm = <0x0a>;
+@@ -4406,10 +4406,29 @@
+ 				google,history-delta-cycle-count = <0x19>;
+ 				google,ssoc-delta = <0x02>;
+ 				google,bd-trickle-recharge-soc = <0x50>;
+ 				google,bd-trickle-enable;
++				google,enable-switch-chg-profile;
+ 				linux,phandle = <0xc1>;
+ 				phandle = <0xc1>;
++
++				google_debug_chg_profile {
++					google,chg-battery-capacity = <0x604>;
++					google,chg-temp-limits = <0x00 0x64 0xc8 0x1a4 0x1cc 0x1e0 0x226>;
++					google,chg-cv-limits = <0x387520 0x39fbc0 0x3c45b0>;
++					google,chg-cc-limits = <0x1e 0x0a 0x00 0x32 0x1e 0x1e 0x64 0x46 0x32 0x50 0x32 0x32 0x32 0x32 0x00 0x1e 0x00 0x00>;
++					google,chg-topoff-limits = <0xfa 0xfa 0xfa 0x1f4 0x1f4 0x1f4>;
++					google,fv-uv-resolution = <0x2710>;
++					google,fv-uv-margin-dpct = <0x3fc>;
++					google,cv-range-accuracy = <0x13880>;
++					google,cv-otv-margin = <0x15f90>;
++					google,cv-debounce-cnt = <0x03>;
++					google,cv-tier-ov-cnt = <0x01>;
++					google,cv-tier-switch-cnt = <0x03>;
++					google,chg-last-tier-vpack-tolerance = <0x1a13>;
++					google,chg-last-tier-dec-current = <0xc350>;
++					google,chg-last-tier-term-current = <0x324b0>;
++				};
+ 			};
+ 
+ 			google,charger {
+ 				compatible = "google,charger";

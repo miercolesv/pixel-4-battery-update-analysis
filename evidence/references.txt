@@ -1,0 +1,8 @@
+Direct B/BL matches for 0xc0b2e8: 0xc04948, 0xc0b2a0
+chg_profile_switch: absent before, first match at 0x16374b0 after
+google_debug_chg_profile: absent before, first match at 0x164f0ed after
+google,enable-switch-chg-profile: absent before, first match at 0x164f251 after
+update debug_chg_profile: absent before, first match at 0x17d1b00 after
+0xbfa6e0 -> 0x164f251 b'google,enable-switch-chg-profile'
+0xc0b32c -> 0x164f0ed b'google_debug_chg_profile'
+0xc0b3a0 -> 0x17d1aee b'\x016google_battery: update debug_chg_profile:%d -> %d\n'
