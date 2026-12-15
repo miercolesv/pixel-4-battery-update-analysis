@@ -1,0 +1,8 @@
+/inputs/
+/work/
+.venv/
+__pycache__/
+*.img
+*.lz4
+*.zip
+*.raw
